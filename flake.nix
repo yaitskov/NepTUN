@@ -12,7 +12,7 @@
                 pname = "neptun";
                 version = "v2.2.3";
                 src = ./.;
-                cargoHash = "";
+                cargoHash = "sha256-iC9ExjPp6OAaMY8rfg9wuzRk4YTbSV/MXB3Nzg4tpYc=";
                 prePatch = ''
                       find -name '*.sh' -exec sed -i 's/\/bin\/bash/\/usr\/bin\/env bash/' {} \;
                     '';
@@ -28,7 +28,8 @@
                 env = {
                   RUSTFLAGS = "-C link-arg=-L${pkgs.libpcap}/lib";
                 };
-                propagatedBuildInputs = with pkgs; [ git cargo pkg-config libpcap ];
+                nativeBuildInputs = with pkgs; [ git ];
+                propagatedBuildInputs = with pkgs; [ pkg-config libpcap ];
               });
         });
 }
