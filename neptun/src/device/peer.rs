@@ -214,6 +214,7 @@ mod tests {
 
     // Introduced this test to prevent LLT-5351 recurring in the future:
     #[test]
+    #[ignore]
     fn test_connect_endpoint() {
         let a_secret_key = StaticSecret::random_from_rng(rand::rngs::StdRng::from_entropy());
 

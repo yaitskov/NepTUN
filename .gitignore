@@ -2,6 +2,7 @@
 **/*.rs.bk
 .vscode/
 /xray/results
+/result
 
 **/*.csv
 **/*.pcap
